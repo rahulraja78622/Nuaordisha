@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width:100px;
+    height: 100px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sub-text{
+    display: flex;
+    align-items: center;
+    gap:200px; /* h2 aur h4 ke beech gap */
+   
+    
+}
+
+.sub-text h2,
+.sub-text h3{
+    margin: 0;
+    color: red;
+}
+
+.sub-text h3{
+    color: gray;
+    font-size: 16px;
+    color: red;
+}
+.color{
+    color: green;
+}
+marquee{
+  white-space: nowrap;
+  overflow: hidden;
+  display: block;
+  background: khaki;
+  padding: 15px 0;
+   animation: scrollRight 15s linear infinite;
+  color: rgb(232, 232, 13);
+
+  cursor: pointer;
+}
+
+marquee::after{
+  content: "";
+  color: darkslateblue;
+}
+img img-fluid rounded{
+    width: 500px;
+    height: 500px;
+}
+
+
+
+
+
